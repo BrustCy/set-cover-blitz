@@ -1,3 +1,4 @@
+# Exact minimum set cover: branch and bound with packing lower bound.
 import os
 import sys
 sys.setrecursionlimit(10000)
